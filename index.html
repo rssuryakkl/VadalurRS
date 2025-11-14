@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <title>அ.தி.மு.க - வடலூர் நகரம்</title>
+  <link rel="stylesheet" href="style.css">
+</head> 
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const openMenuBtn = document.getElementById("openMenu");
+    const closeMenuBtn = document.getElementById("closeMenu");
+    const newOverlay = document.getElementById("newOverlay");
+
+    // Toggle menu on ☰ click
+    openMenuBtn.addEventListener("click", () => {
+      newOverlay.classList.toggle("active");
+    });
+
+    // Hide menu on ✕ click
+    closeMenuBtn.addEventListener("click", () => {
+      newOverlay.classList.remove("active");
+    });
+  });
+</script>
+
+
+
+
+
+<body>
+
+
+
+  <!-- 🔰 HEADER -->
+<header>
+  <div class="header-top">
+    <img src="Images/AIAMK_LOGO.png" class="logo" alt="AIADMK Logo">
+<!-- 🔲 Overlay Menu Button -->
+<!-- 🔲 Overlay Menu Button -->
+<button class="new-menu-btn" id="openMenu">☰</button>
+
+<!-- 🔳 Overlay Content -->
+<div id="newOverlay" class="new-overlay">
+  <div class="new-menu-content">
+    <button id="closeMenu" class="close-btn">✕</button>
+    <h2>முகப்பு</h2>
+    <ul>
+      <li><a href="index.html">கழகம் ></a></li>
+      <li><a href="achievements.html">சாதனைகள் ></a></li>
+      <li><a href="decisions.html">செயற்குழு தீர்மானங்கள் 2024 ></a></li>
+      <li><a href="reports.html">அறிக்கைகள் ></a></li>
+      <li><a href="news.html">செய்திகள் ></a></li>
+      <li><a href="web-engineer.html">வலைத்தளப் பொறியாளர் செயலாளர் ></a></li>
+    </ul>
+  </div>
+</div>
+
+
+
+
+
+
+
+  </div>
+  <h3>அண்ணாதுரை, எம்.ஜி.ஆர், ஜெயலலிதா அவர்களின் வழியில்</h3>
+
+  <h1>அனைத்திந்திய அண்ணா திராவிட முன்னேற்றக் கழகத்திற்கு வரவேற்கிறோம்🙏🙏</h1>
+  <h2 style="text-align: center;">
+  கடலூர் தெற்கு மாவட்டம்,<br>
+  <span>வடலூர் நகர கழகம்</span>
+</h2>
+
+</header>
+
+
+
+
+
+
+
+<!-- 🔳 Banner Section -->
+<div class="top-banner">
+  <img src="Images/IT2.jpg" alt="Top Banner" class="banner-img">
+</div>
+
+
+<!-- 🔄 New 4-Image Slider -->
+<div class="new-carousel">
+  <button class="new-arrow left" id="prevNew">❮</button>
+
+  <div class="new-slides-container" id="newSlidesContainer">
+    <img class="new-slide" src="Images/M1.jpg" alt="Slide 1">
+    <img class="new-slide" src="Images/M2.jpg" alt="Slide 2">
+    <img class="new-slide" src="Images/M3.jpg" alt="Slide 3">
+    <img class="new-slide" src="Images/M4.jpg" alt="Slide 4">
+    <img class="new-slide" src="Images/M1.jpg" alt="Slide 5">
+    <img class="new-slide" src="Images/M2.jpg" alt="Slide 6">
+    <img class="new-slide" src="Images/M3.jpg" alt="Slide 7">
+  </div>
+
+  <button class="new-arrow right" id="nextNew">❯</button>
+</div>
+
+<div class="slider-caption">
+  <p>
+    தண்ணீர் பந்தல் விழாவினை அருமை அண்ணன் சொராத்தூர் இரா.இராஜேந்திரன் அவர்கள் தலைமையீல் துவாங்கி வைத்தர்<br>
+    வடலூர் சி.எஸ்பாபு அவர்கள்
+கடலூர் தெற்கு மாவட்ட
+வடலூர் நகர கழக செயலாளர்<br>
+    <strong>#அண்ணன்_சொரத்தூரார் அவர்கள்</strong><br>
+    மற்றும் கழக நிர்வாகிகள் ⚫️⚪️🔴
+  </p>
+</div>
+
+<script>
+  let newIndex = 0;
+  const newSlides = document.querySelectorAll(".new-slide");
+  const newContainer = document.getElementById("newSlidesContainer");
+
+  function showNewSlide(index) {
+    const offset = -index * 1000;
+    newContainer.style.transform = `translateX(${offset}px)`;
+  }
+
+  function nextNewSlide() {
+    newIndex = (newIndex + 1) % newSlides.length;
+    showNewSlide(newIndex);
+  }
+
+  function prevNewSlide() {
+    newIndex = (newIndex - 1 + newSlides.length) % newSlides.length;
+    showNewSlide(newIndex);
+  }
+
+  document.getElementById("nextNew").addEventListener("click", nextNewSlide);
+  document.getElementById("prevNew").addEventListener("click", prevNewSlide);
+
+  // Auto-slide every 5 seconds
+  setInterval(nextNewSlide, 5000);
+
+  // Initialize on page load
+  window.addEventListener("DOMContentLoaded", () => {
+    showNewSlide(newIndex);
+  });
+</script>
+
+
+
+
+<div class="carousel">
+  <button class="arrow left" onclick="prevSlide()">❮</button>
+
+  <div class="slides-container">
+    <img class="slide" src="Images/G1.jpg" alt="G1">
+    <img class="slide" src="Images/G2.jpg" alt="G2">
+    <img class="slide" src="Images/G3.jpg" alt="G3">
+    <img class="slide" src="Images/G4.jpg" alt="G4">
+    <img class="slide" src="Images/G5.jpg" alt="G5">
+    <img class="slide" src="Images/G6.jpg" alt="G6">
+  </div>
+
+  <button class="arrow right" onclick="nextSlide()">❯</button>
+</div>
+
+<script>
+  let currentIndex = 0;
+  const slides = document.querySelectorAll('.slide');
+  const slideWidth = 1000; // match image width
+
+  function showSlide(index) {
+    const container = document.querySelector('.slides-container');
+    container.style.transform = `translateX(-${index * slideWidth}px)`;
+  }
+
+  function nextSlide() {
+    currentIndex = (currentIndex + 1) % slides.length;
+    showSlide(currentIndex);
+  }
+
+  function prevSlide() {
+    currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+    showSlide(currentIndex);
+  }
+
+  // Auto-rotate every 3 seconds
+  setInterval(nextSlide, 3000);
+
+  // Init on load
+  window.onload = () => showSlide(currentIndex);
+</script>
+
+
+<div class="slider-caption">
+  <p>
+    தைப்பூச ஜோதிதரிசண அன்னதான பெருவிழா இனிதே துவங்கியது✨️🙏<br>
+    @abr_bakthan<br>
+    வடலூர் வள்ளலார் தைபூச ஜோதி தரிசனம் காணவரும் பக்தர்களுக்கு 💥🙏✨️<br>
+    வடலூர் நகர கழகத்தின் சார்பில் அன்னதானம் வழங்கும் இடத்தினை பார்வையிட்டு ஆலோசனைகள் வழங்கினார்<br>
+    <strong>#அண்ணன்_சொரத்தூரார் அவர்கள்</strong><br>
+    மற்றும் கழக நிர்வாகிகள் ⚫️⚪️🔴
+  </p>
+</div>
+
+
+
+  <!-- 🔺 TOP NAVIGATION BAR -->
+  <nav>
+    <!-- <a href="#">முகப்பு</a>
+    <a href="#">பற்றியவை</a>
+    <a href="#">நாயகர்கள்</a>
+    <a href="#">நிகழ்வுகள்</a>
+    <a href="#">தொடர்பு</a> -->
+    
+  </nav>
+  <!-- 🟩 HERO SECTION -->
+  <div class="hero">
+    <h1>மக்கள் சேவையே எங்கள் கடமை!</h1>
+  </div>
+
+
+
+
+  <!-- 📌 SOCIAL SIDEBAR -->
+  <div class="social-sidebar">
+    <a class="fb" href="https://www.facebook.com/vatalur.nakara.a.i.atimuka" target="_blank">
+  <img src="Images/Facebook.png" alt="Facebook" class="social-icon">
+</a>
+<a class="x" href="https://x.com/Vadalur_AIADMK?t=8UQJw7P2lp5mNdC1pSXYhQ&s=09" target="_blank">
+  <img src="Images/twitte.png" alt="X" class="social-icon">
+</a>
+<a class="yt" href="https://youtube.com/@newsj?si=dcujOoV6P2TDsK_D" target="_blank">
+  <img src="Images/Youtube_logo.png" alt="YouTube" class="social-icon">
+</a>
+
+    <a class="ig" href="https://www.instagram.com/aiadmk_cud_south?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+  <img src="Images/Instagram_icon.png" alt="Instagram" class="social-icon">
+</a>
+<a class="wh" href="https://www.whatsapp.com" target="_blank">
+  <img src="Images/WH1.png" alt="whatsapp" class="social-icon">
+</a>
+  </div>
+
+  <!-- 📘 & 🐦 SOCIAL MEDIA FEEDS -->
+  <div class="feeds">
+    <div class="fb-page"
+         data-href="https://www.facebook.com/YOUR_PAGE"
+         data-tabs="timeline"
+         data-width="500"
+         data-height="600"
+         data-small-header="false"
+         data-adapt-container-width="true"
+         data-hide-cover="false"
+         data-show-facepile="true">
+      <blockquote cite="https://www.facebook.com/YOUR_PAGE" class="fb-xfbml-parse-ignore">
+        <a href="https://www.facebook.com/YOUR_PAGE">Facebook</a>
+      </blockquote>
+    </div>
+
+    <a class="twitter-timeline"
+       data-width="500"
+       data-height="600"
+       href="https://twitter.com/aiadmkofficial">
+      Tweets by AIADMK
+    </a>
+  </div>
+
+
+  <!-- 📢 Static Banner Image -->
+<div class="top-banner">
+  <img src="Images/ITWHGR.jpg" alt="Banner" class="banner-img">
+</div>
+
+
+  <!-- ⚓ FOOTER -->
+  <footer>
+    <p>&copy; 2025 AIADMK - வடலூர் நகரம். அனைத்து உரிமைகள் பாதுகாக்கப்பட்டவை.</p>
+  </footer>
+
+  <!-- External JS -->
+  <script src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v19.0" async defer crossorigin="anonymous"></script>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
+<footer class="main-footer">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h4>தலைமை அலுவலகம்</h4>
+      <p>
+        “பக்கர் எம்.ஜி.ஆர் மாளிகை”<br>
+        தொலைபேசி எண் : <br>
+        கடலூர் தெற்கு மாவட்டம் ,வடலூர் நகர கழகம், 607303.<br>
+      </p>
+    </div>
+
+    <div class="footer-section">
+      <h4>அதிமுக சாதனைகள்</h4>
+      <p>புரட்சித்தலைவியின் சாதனைகள்</p>
+      <p>புரட்சித்தலைவியின் சாதனைகள்</p>
+      <p>புரட்சித்தமிழர் எடப்பாடியரின் சாதனைகள்</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>வெளியீடுகள்</h4>
+      <img src="Images/Newsj_Logo.png" alt="News J" class="footer-img">
+      <img src="Images/N Amma.png" alt="Dinamalar" class="footer-img">
+    </div>
+
+    <div class="footer-section">
+      <h4>சமூக வலைத்தளம்</h4>
+      <div class="social-icons">
+        <a href="#" target="_blank"><img src="Images/Facebook.png" alt="FB"></a>
+        <a href="#" target="_blank"><img src="Images/twitte.png" alt="X"></a>
+        <a href="#" target="_blank"><img src="Images/Youtube_logo.png" alt="YT"></a>
+        <a href="#" target="_blank"><img src="Images/Instagram_icon.png" alt="IG"></a>
+      </div>
+      <p><strong>Official ID:</strong></p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © All rights reserved. Made by AIADMK IT Wing.
+  </div>
+</footer>
